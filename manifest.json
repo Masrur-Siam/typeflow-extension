@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TypeFlow Studio Pro",
+  "version": "3.3",
+  "description": "Smart character-by-character auto typer for any web input.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
